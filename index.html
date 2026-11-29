@@ -4,11 +4,102 @@
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<title>Document</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=Instrument+Serif:ital@0;1&display=swap"
+			rel="stylesheet"
+		/>
 		<link rel="stylesheet" href="./style.css" />
 	</head>
 	<body>
-		<header></header>
-		<main></main>
-		<footer></footer>
+		<main>
+			<section class="portfolio">
+				<div class="container portfolio__container">
+					<img src="./portfolio.png" alt="" class="portfolio__img" />
+					<div class="portfolio__top">
+						<p>GHL Specialist</p>
+						<span>arrow</span>
+					</div>
+					<div class="portfolio__mid">
+						<h1>Portfolio</h1>
+						<span aria-hidden="true">Portfolio</span>
+					</div>
+					<div class="portfolio__bot">
+						<p>Arnold N Unson</p>
+						<a href="#">www.proskills.digital</a>
+					</div>
+				</div>
+			</section>
+			<section class="hero">
+				<header class="header">
+					<div class="container header__container">
+						<a href="#" class="header__logo">Dominic</a>
+						<button class="header__menu">
+							Menu
+							<div class="header__menu--lines">
+								<div class="header__menu--line"></div>
+							</div>
+						</button>
+					</div>
+				</header>
+				<div class="container hero__container">
+					<div class="hero__img-wrapper">
+						<img src="./hero.png" alt="" class="hero__img" />
+					</div>
+
+					<div class="hero__inner-wrapper">
+						<div class="hero__info">
+							<h1 class="hero__title">
+								<span class="hero__title--small">Hey. I'm Solt,</span> A UI/UX
+								<span class="hero__title--italic">& Brand</span> Designer
+							</h1>
+							<p class="hero__text">
+								Transforming ideas into stunning visuals &mdash; UI/UX and brand
+								design that captivates, engages and delivers results.
+							</p>
+							<button class="hero__cta">
+								<span class="hero__cta-text">Contact me</span>
+								<span class="hero__cta-icon-wrapper">
+									<svg
+										xmlns="http://www.w3.org/2000/svg"
+										width="16"
+										height="16"
+										viewBox="0 0 24 24"
+										fill="none"
+										stroke="currentColor"
+										stroke-width="3"
+										stroke-linecap="round"
+										stroke-linejoin="round"
+										class="hero__cta-icon"
+									>
+										<path d="M5 12h14" />
+										<path d="m12 5 7 7-7 7" />
+									</svg>
+								</span>
+							</button>
+						</div>
+						<ul class="hero__meta">
+							<li>
+								<span class="hero__meta-number">15+</span>
+								<span class="hero__meta-text">Years Experience</span>
+							</li>
+							<li>
+								<span class="hero__meta-number">280+</span>
+								<span class="hero__meta-text">Projects delivered</span>
+							</li>
+							<li>
+								<span class="hero__meta-number">*99%</span>
+								<span class="hero__meta-text">Clients satisfaction</span>
+							</li>
+							<li>
+								<span class="hero__meta-number">50</span>
+								<span class="hero__meta-text">Clients worldwide</span>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</section>
+		</main>
 	</body>
 </html>
